@@ -1,5 +1,5 @@
 * [[Home]]
 * Clouds
-* [[Google Cloud]]
-* [[Amazon AWS]]
-* [[Microsoft Azure]]
+  - [[Google Cloud]]
+  - [[Amazon AWS]]
+  - [[Microsoft Azure]]
