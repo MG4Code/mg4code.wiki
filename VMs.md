@@ -14,3 +14,9 @@ Requirements:
 to run:
 1. vagrant up
 2. vagrant ssh
+
+other commands:
+* vagrant status
+* vagrant suspend
+* vagrant halt
+* vagrant destroy
