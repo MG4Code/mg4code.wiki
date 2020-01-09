@@ -3,3 +3,5 @@
   - [[Google Cloud]]
   - [[Amazon AWS]]
   - [[Microsoft Azure]]
+* Notes
+  - [[VMs]]
