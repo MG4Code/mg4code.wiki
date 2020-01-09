@@ -5,3 +5,4 @@
   - [[Microsoft Azure]]
 * Notes
   - [[VMs]]
+  - [[Linux]]
