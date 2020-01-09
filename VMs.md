@@ -4,4 +4,13 @@ Vagrant is a program that makes VMs more convenient to use. For example when you
 
 - [ ] [Getting Start](https://www.vagrantup.com/intro/getting-started/)
 
-Vagrantfile example: https://www.udacity.com/api/nodes/4713348570/supplemental_media/vagrantfile/download
+Vagrantfile example ([Download](https://www.udacity.com/api/nodes/4713348570/supplemental_media/vagrantfile/download))
+
+Requirements:
+* Git
+* VirtualBox
+* Vagrant
+
+to run:
+1. vagrant up
+2. vagrant ssh
