@@ -7,5 +7,6 @@
   - [[VMs]]
   * Linux
     - [[Directories]]
-    - [[User Management]]
-    - [[Network]]
+    * Linux Security
+      - [[User Management]]
+      - [[Network]]
