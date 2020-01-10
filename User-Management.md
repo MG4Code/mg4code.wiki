@@ -1,4 +1,4 @@
-* **Password **(Check /etc/passwd)
+* **Password** (Check /etc/passwd)
 
 * **Adding User**
   * Add user to sudoers
