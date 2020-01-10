@@ -5,4 +5,6 @@
   - [[Microsoft Azure]]
 * Notes
   - [[VMs]]
-  - [[Linux]]
+  * Linux
+    - [[Directories]]
+    - [[passwd]]
