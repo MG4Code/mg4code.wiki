@@ -7,4 +7,4 @@
   - [[VMs]]
   * Linux
     - [[Directories]]
-    - [[passwd]]
+    - [[User Management]]
