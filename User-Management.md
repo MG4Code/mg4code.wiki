@@ -1,17 +1,20 @@
-* Password
-Check /etc/passwd
+* **Password **(Check /etc/passwd)
 
-* Adding User
-* Add user to sudoers
-  * add user directly to sudoers
-  * add user file to sudoers.d: it is better to have users here as the distribution update can overwrite the "sudoers" file.
+* **Adding User**
+  * Add user to sudoers
+    * add user directly to sudoers
+    * add user file to sudoers.d: it is better to have users here as the distribution update can overwrite the "sudoers" file.
 
-* File Permission
+* **File Permission (chmod)** 
 https://www.pluralsight.com/blog/it-ops/linux-file-permissions
 
-usermod & chmod
+* **User Permission (usermod)** 
+  * we can add user to sudoers or add user to group that has the specific permissions.
 
-we can add user to sudoers or add user to group that has the specific permissions.
+### man page
+* man -wK "String for search"
+* man -wk command
+* apropos command
 
 **Link**
 * https://help.ubuntu.com/community/Sudoers
