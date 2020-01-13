@@ -1,14 +1,3 @@
 # Deploying on AWS
 
-CI (Continuous Integration)
-* Code
-* Build
-* Test
-
-CD (Continuous Delivery)
-* Provision
-* Deploy
-* Acceptance Deploy
-
-Deploy
-* Provision Deploy
+![](https://github.com/iMilad/mg4code/blob/master/CI-CD.PNG)
