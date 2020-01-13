@@ -3,6 +3,7 @@
   - [[Google Cloud]]
   - [[Amazon AWS]]
     - [[Deploying on AWS]]
+    - [[IAM]]
   - [[Microsoft Azure]]
 * Notes
   - [[VMs]]
