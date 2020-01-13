@@ -2,6 +2,7 @@
 * Clouds
   - [[Google Cloud]]
   - [[Amazon AWS]]
+    - [[Pricing]]
     - [[Deploying on AWS]]
     - [[IAM]]
   - [[Microsoft Azure]]
