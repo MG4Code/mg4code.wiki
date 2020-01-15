@@ -1,6 +1,9 @@
 ## Identity and Access Management (IAM)
 create an AWS Identity and Access Management (IAM) user specifically for this course. This IAM user will have **limited access to the AWS resources** required by this project. As a best practice, make sure to use the username and password of the IAM user you create (rather than your root credentials) to sign in to the AWS Management Console.
 
+## CloudTrail
+to check the user/s activities
+
 ## Steps
 1. Create an IAM policy
 * In the AWS Management Console, click Services, then click IAM to open the IAM dashboard.
