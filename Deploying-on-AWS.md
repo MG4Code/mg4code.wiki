@@ -3,6 +3,10 @@
 ## AWS Elastic Beanstalk
 https://aws.amazon.com/elasticbeanstalk/?nc1=h_ls
 
+## Workflow
+1. Elastic Beanstalk --> zip the package, upload manually
+2. CodeBuild --> build the package, it will zip it and then we can upload it to step1
+
 
 ## CodeBuild
 How to trigger:
