@@ -5,6 +5,7 @@
     - [[Pricing]]
     - [[Deploying on AWS]]
     - [[IAM]]
+    - [[AWS Systems Manager]]
   - [[Microsoft Azure]]
 * Notes
   - [[VMs]]
