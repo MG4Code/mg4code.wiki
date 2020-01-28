@@ -1,0 +1,1 @@
+Systems Manager operates on running infrastructure.
