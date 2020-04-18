@@ -1,12 +1,12 @@
 * [[Home]]
 * Clouds
-  - [[Google Cloud]]
-  - [[Amazon AWS]]
+  * Google Cloud
+  * Amazon AWS
     - [[General Info]]
     - [[Deploying on AWS]]
     - [[IAM]]
     - [[AWS Systems Manager]]
-  - [[Microsoft Azure]]
+  * Microsoft Azure
 * Notes
   - [[VMs]]
   * Linux
