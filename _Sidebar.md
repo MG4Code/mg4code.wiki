@@ -1,18 +1,18 @@
-* [[Home]]
-* Clouds
-  * Google Cloud
-  * Amazon AWS
+[[Home]]
+Clouds
+  Google Cloud
+  Amazon AWS
     - [[General Info]]
     - [[Deploying on AWS]]
     - [[IAM]]
     - [[AWS Systems Manager]]
-  * Microsoft Azure
-* Notes
+  Microsoft Azure
+Notes
   - [[VMs]]
-  * Linux
+  Linux
     - [[Directories]]
-    * Linux Security
+    Linux Security
       - [[User Management]]
       - [[Network]]
-  * GIT
+  GIT
     - [[.hooks]]
