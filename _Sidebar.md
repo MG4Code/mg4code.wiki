@@ -2,7 +2,7 @@
 * Clouds
   - [[Google Cloud]]
   - [[Amazon AWS]]
-    - [[Pricing]]
+    - [[General Info]]
     - [[Deploying on AWS]]
     - [[IAM]]
     - [[AWS Systems Manager]]
