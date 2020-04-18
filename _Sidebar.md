@@ -1,31 +1,21 @@
 [[Home]]
 
-Clouds
 
-  Google Cloud
-
-  Amazon AWS
-
-    - [[General Info]]
-    - [[Deploying on AWS]]
-    - [[IAM]]
-    - [[AWS Systems Manager]]
-
-  Microsoft Azure
+Amazon AWS
+  - [[General Info]]
+  - [[Deploying on AWS]]
+  - [[IAM]]
+  - [[AWS Systems Manager]]
 
 Notes
-
   - [[VMs]]
 
-  Linux
+Linux
+  - [[Directories]]
 
-    - [[Directories]]
+  * Linux Security
+    - [[User Management]]
+    - [[Network]]
 
-    Linux Security
-
-      - [[User Management]]
-      - [[Network]]
-
-  GIT
-
-    - [[.hooks]]
+GIT
+  - [[.hooks]]
