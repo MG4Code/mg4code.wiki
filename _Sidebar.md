@@ -5,6 +5,7 @@ Amazon AWS
   - [[General Info]]
   - [[Deploying on AWS]]
   - [[IAM]]
+  - [[Elastic IP]]
   - [[AWS Systems Manager]]
 
 Notes
